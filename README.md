@@ -1,14 +1,21 @@
-# `react-localstorage`
+# react-localstorage
 
-> Simple React hook for localStorage state with sync and serialization.
+A simple React hook for localStorage state with sync and serialization.
 
-## Install
+## Features
 
-```sh
+- Syncs across tabs/components
+- Type-safe with generics
+- Value safety when missing or invalid
+- Safe serialization/deserialization
+
+## Installation:
+
+```bash
 npm install react-localstorage
 ```
 
-## Usage
+## Usage:
 
 ```jsx
 import { useLocalStorage } from "react-localstorage";
@@ -25,8 +32,3 @@ function Workspace() {
   );
 }
 ```
-
-- Syncs across tabs/components
-- Type-safe with generics
-- Value safety when missing or invalid
-- Safe serialization/deserialization
