@@ -21,13 +21,15 @@ npm install react-localstorage
 import { useLocalStorage } from "react-localstorage";
 
 function Workspace() {
-  const [workspace, setWorkspace] = useLocalStorage("primaryWorkspace");
+  const [workspace, setWorkspace, removeWorkspace] =
+    useLocalStorage<string>("primaryWorkspace");
 
   return (
     <div>
-      <p>Primary workspace: {workspace || "None"}</p>
+      <p>Primary workspace: {workspace ?? "None"}</p>
       <button onClick={() => setWorkspace("Alpha")}>Alpha</button>
       <button onClick={() => setWorkspace("Beta")}>Beta</button>
+      <button onClick={removeWorkspace}>Clear</button>
     </div>
   );
 }
