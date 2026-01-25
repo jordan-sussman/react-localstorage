@@ -22,7 +22,7 @@ import { useLocalStorage } from "react-localstorage";
 
 function Workspace() {
   const [workspace, setWorkspace, removeWorkspace] =
-    useLocalStorage<string>("primaryWorkspace");
+    useLocalStorage("primaryWorkspace");
 
   return (
     <div>
